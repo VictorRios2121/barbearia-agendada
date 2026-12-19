@@ -1,7 +1,7 @@
 # Arquitetura do projeto — Etapa 00
 
 ## Escopo
-Fundação estrutural React + TypeScript na stack padrão Lovable: TanStack Start, TanStack Router, Vite e Tailwind CSS v4. Não há regras de agendamento, persistência, autenticação, cobrança, dados fictícios ou identidade visual. Esta etapa encerra antes do Módulo 01.
+Fundação estrutural React + TypeScript na stack padrão Lovable: TanStack Start, TanStack Router, Vite e Tailwind CSS v4. Não há regras de agendamento, persistência, autenticação, cobrança ou dados fictícios. A identidade visual posteriormente fornecida está definida em DESIGN_SYSTEM.md. Esta etapa encerra antes do Módulo 01.
 
 ## Camadas
 ```text
@@ -35,4 +35,4 @@ Repositórios exigem escopo de empresa e paginação por cursor; chaves de cache
 Arquivos serão armazenados separadamente; entidades guardam caminhos de storage, não imagens binárias ou base64. Usar Lovable Cloud quando a persistência for necessária. Sem tabelas ou migrações nesta etapa.
 
 ## Referência obrigatória
-Antes de qualquer próximo prompt, ler este documento e MODULE_MAP, DATA_MODEL, ROUTES, DEPENDENCIES e IMPLEMENTATION_STATUS. Alterar apenas o módulo solicitado, avaliar dependências antes de mudar rotas e preservar funcionalidades aprovadas.
+Antes de qualquer próximo prompt, ler este documento e MODULE_MAP, DATA_MODEL, ROUTES, DEPENDENCIES, IMPLEMENTATION_STATUS e DESIGN_SYSTEM. Alterar apenas o módulo solicitado, avaliar dependências antes de mudar rotas e preservar funcionalidades aprovadas.

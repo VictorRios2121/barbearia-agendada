@@ -38,3 +38,6 @@ use the editor.
 - Global identities and permission/plan dictionaries are platform entities; memberships and roles are tenant scoped, and platform administration requires independent server authorization.
 - Centralize plan prices in src/config/plans.ts and capabilities in src/services/entitlements.ts; entitlements are not an authorization or billing implementation.
 - No persistence adapter or authentication is implemented in Stage 00; connect Lovable Cloud only when real storage or accounts are requested, and never present UI-only guards as data security.
+
+## Permanent design system
+- Read docs/DESIGN_SYSTEM.md before new modules; reuse src/styles.css semantic tokens and Urbanist, keeping establishment customization scoped away from the central platform to preserve its identity.

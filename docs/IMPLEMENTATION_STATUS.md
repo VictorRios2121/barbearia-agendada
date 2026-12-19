@@ -8,7 +8,7 @@
 - Planos centralizados: Essencial 15999 centavos/mês, Pro 19575 centavos/mês, moeda BRL. Essencial sem catálogo e personalização; Pro com ambos. Demais permissões indefinidas.
 - Repositórios paginados e cache por empresa como contratos sem I/O.
 - Documentação de arquitetura, módulos, modelo, rotas, dependências e status.
-- Sem dados fictícios, funcionalidades operacionais, migrações, cobrança ou identidade visual definitiva.
+- Sem dados fictícios, funcionalidades operacionais, migrações, cobrança. Design system permanente aplicado posteriormente às telas estruturais conforme docs/DESIGN_SYSTEM.md.
 
 ## Pendências para Módulo 01
 1. Definir regras e critérios do agendamento público, serviços, profissionais, combos, disponibilidade e confirmação.
@@ -33,3 +33,10 @@ Testes mantidos em src/test cobrem preços, permissões definidas, namespace de 
 
 ## Limite
 Parar na Etapa 00. Consultar estes seis documentos obrigatoriamente antes da etapa seguinte.
+
+## Verificação do design system permanente
+- 47 testes da fundação passaram após a aplicação visual.
+- Entrada e páginas de empresa, superadmin e área pública conferidas em 1280×1800 e 390×844, sem transbordamento horizontal.
+- Urbanist carregada no navegador; H1 de 46px no computador, seleções neon com aria-current e redução de movimento conferidas.
+- Navegação da entrada para empresa e Agenda exercitada, sem erros de console ou execução.
+- Apenas apresentação e documentação alteradas; módulos operacionais permanecem reservados.

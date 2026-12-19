@@ -1,23 +1,16 @@
-import { createFileRoute } from "@tanstack/react-router";
-
-// The home route ships no og:image, so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
-export const Route = createFileRoute("/")({
-  component: Index,
-});
-
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
+import { createFileRoute, Link } from '@tanstack/react-router';
+import { pageHead } from '@/config/metadata';
+export const Route = createFileRoute('/')({ head: () => pageHead('Ambientes', 'Fundação'), component: Index });
 function Index() {
-  return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
-  );
+  return <main className="foundation-home">
+    <p className="technical-label">ETAPA 00 — ESQUELETO ESTRUTURAL</p>
+    <h1>SaaS de agendamentos</h1>
+    <p className="home-description">Estrutura dos ambientes</p>
+    <nav aria-label="Ambientes" className="environment-list">
+      <Link to="/publico"><strong>Área pública</strong><span>Estrutura de atendimento ao cliente</span></Link>
+      <Link to="/empresa"><strong>Área da empresa</strong><span>Estrutura administrativa do estabelecimento</span></Link>
+      <Link to="/superadmin"><strong>Área superadmin</strong><span>Estrutura de administração da plataforma</span></Link>
+    </nav>
+    <p className="home-note">Páginas reservadas, sem dados ou funcionalidades operacionais.</p>
+  </main>;
 }

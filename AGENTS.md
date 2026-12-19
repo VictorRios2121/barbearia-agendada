@@ -28,3 +28,13 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+
+## Architecture — Stage 00
+- Read docs/PROJECT_ARCHITECTURE.md, MODULE_MAP.md, DATA_MODEL.md, ROUTES.md, DEPENDENCIES.md and IMPLEMENTATION_STATUS.md before future work; they define the progressive module boundaries.
+- Keep TanStack Start file routes in src/routes (the Pages layer), reusable layouts in src/layouts and structural UI in src/components; this preserves the standard stack without a competing router.
+- Keep six modules under src/modules with their own components, hooks, services and types; use shared contracts instead of cross-module internal imports to avoid circular dependencies.
+- Use tenant_id on business entities and explicit tenant scope in repository contracts and cache keys; server membership checks, tenant-matched relationships and RLS must precede actual business data access.
+- Global identities and permission/plan dictionaries are platform entities; memberships and roles are tenant scoped, and platform administration requires independent server authorization.
+- Centralize plan prices in src/config/plans.ts and capabilities in src/services/entitlements.ts; entitlements are not an authorization or billing implementation.
+- No persistence adapter or authentication is implemented in Stage 00; connect Lovable Cloud only when real storage or accounts are requested, and never present UI-only guards as data security.

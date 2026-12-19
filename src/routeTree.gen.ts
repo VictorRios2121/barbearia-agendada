@@ -10,33 +10,519 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as EmpresaRouteImport } from './routes/empresa'
+import { Route as SuperadminRouteImport } from './routes/superadmin'
+import { Route as EmpresaIndexRouteImport } from './routes/empresa.index'
+import { Route as EmpresaAgendaRouteImport } from './routes/empresa.agenda'
+import { Route as EmpresaAgendamentosRouteImport } from './routes/empresa.agendamentos'
+import { Route as EmpresaAssinaturaRouteImport } from './routes/empresa.assinatura'
+import { Route as EmpresaClientesRouteImport } from './routes/empresa.clientes'
+import { Route as EmpresaCombosRouteImport } from './routes/empresa.combos'
+import { Route as EmpresaComissoesRouteImport } from './routes/empresa.comissoes'
+import { Route as EmpresaConfiguracoesRouteImport } from './routes/empresa.configuracoes'
+import { Route as EmpresaDashboardRouteImport } from './routes/empresa.dashboard'
+import { Route as EmpresaFidelidadeRouteImport } from './routes/empresa.fidelidade'
+import { Route as EmpresaFinanceiroRouteImport } from './routes/empresa.financeiro'
+import { Route as EmpresaListaEsperaRouteImport } from './routes/empresa.lista-espera'
+import { Route as EmpresaNotificacoesRouteImport } from './routes/empresa.notificacoes'
+import { Route as EmpresaProdutosRouteImport } from './routes/empresa.produtos'
+import { Route as EmpresaProfissionaisRouteImport } from './routes/empresa.profissionais'
+import { Route as EmpresaRelatoriosRouteImport } from './routes/empresa.relatorios'
+import { Route as EmpresaReservasProdutosRouteImport } from './routes/empresa.reservas-produtos'
+import { Route as EmpresaServicosRouteImport } from './routes/empresa.servicos'
+import { Route as PublicoIndexRouteImport } from './routes/publico.index'
+import { Route as PublicoSlugRouteImport } from './routes/publico.$slug'
+import { Route as SuperadminIndexRouteImport } from './routes/superadmin.index'
+import { Route as SuperadminAssinaturasRouteImport } from './routes/superadmin.assinaturas'
+import { Route as SuperadminConfiguracoesRouteImport } from './routes/superadmin.configuracoes'
+import { Route as SuperadminControleAcessoRouteImport } from './routes/superadmin.controle-acesso'
+import { Route as SuperadminCuponsRouteImport } from './routes/superadmin.cupons'
+import { Route as SuperadminCustosRouteImport } from './routes/superadmin.custos'
+import { Route as SuperadminEmpresasRouteImport } from './routes/superadmin.empresas'
+import { Route as SuperadminPlanosRouteImport } from './routes/superadmin.planos'
+import { Route as SuperadminReceitaRecorrenteRouteImport } from './routes/superadmin.receita-recorrente'
+import { Route as SuperadminUsuariosRouteImport } from './routes/superadmin.usuarios'
+import { Route as SuperadminVisaoGeralRouteImport } from './routes/superadmin.visao-geral'
+import { Route as PublicoSlugIndexRouteImport } from './routes/publico.$slug.index'
+import { Route as PublicoSlugAgendamentoRouteImport } from './routes/publico.$slug.agendamento'
+import { Route as PublicoSlugCancelamentoRouteImport } from './routes/publico.$slug.cancelamento'
+import { Route as PublicoSlugConfirmacaoRouteImport } from './routes/publico.$slug.confirmacao'
+import { Route as PublicoSlugConsultaRouteImport } from './routes/publico.$slug.consulta'
+import { Route as PublicoSlugReagendamentoRouteImport } from './routes/publico.$slug.reagendamento'
+import { Route as PublicoSlugReservaProdutosRouteImport } from './routes/publico.$slug.reserva-produtos'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const EmpresaRoute = EmpresaRouteImport.update({
+  id: '/empresa',
+  path: '/empresa',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SuperadminRoute = SuperadminRouteImport.update({
+  id: '/superadmin',
+  path: '/superadmin',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EmpresaIndexRoute = EmpresaIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => EmpresaRoute,
+} as any)
+const EmpresaAgendaRoute = EmpresaAgendaRouteImport.update({
+  id: '/agenda',
+  path: '/agenda',
+  getParentRoute: () => EmpresaRoute,
+} as any)
+const EmpresaAgendamentosRoute = EmpresaAgendamentosRouteImport.update({
+  id: '/agendamentos',
+  path: '/agendamentos',
+  getParentRoute: () => EmpresaRoute,
+} as any)
+const EmpresaAssinaturaRoute = EmpresaAssinaturaRouteImport.update({
+  id: '/assinatura',
+  path: '/assinatura',
+  getParentRoute: () => EmpresaRoute,
+} as any)
+const EmpresaClientesRoute = EmpresaClientesRouteImport.update({
+  id: '/clientes',
+  path: '/clientes',
+  getParentRoute: () => EmpresaRoute,
+} as any)
+const EmpresaCombosRoute = EmpresaCombosRouteImport.update({
+  id: '/combos',
+  path: '/combos',
+  getParentRoute: () => EmpresaRoute,
+} as any)
+const EmpresaComissoesRoute = EmpresaComissoesRouteImport.update({
+  id: '/comissoes',
+  path: '/comissoes',
+  getParentRoute: () => EmpresaRoute,
+} as any)
+const EmpresaConfiguracoesRoute = EmpresaConfiguracoesRouteImport.update({
+  id: '/configuracoes',
+  path: '/configuracoes',
+  getParentRoute: () => EmpresaRoute,
+} as any)
+const EmpresaDashboardRoute = EmpresaDashboardRouteImport.update({
+  id: '/dashboard',
+  path: '/dashboard',
+  getParentRoute: () => EmpresaRoute,
+} as any)
+const EmpresaFidelidadeRoute = EmpresaFidelidadeRouteImport.update({
+  id: '/fidelidade',
+  path: '/fidelidade',
+  getParentRoute: () => EmpresaRoute,
+} as any)
+const EmpresaFinanceiroRoute = EmpresaFinanceiroRouteImport.update({
+  id: '/financeiro',
+  path: '/financeiro',
+  getParentRoute: () => EmpresaRoute,
+} as any)
+const EmpresaListaEsperaRoute = EmpresaListaEsperaRouteImport.update({
+  id: '/lista-espera',
+  path: '/lista-espera',
+  getParentRoute: () => EmpresaRoute,
+} as any)
+const EmpresaNotificacoesRoute = EmpresaNotificacoesRouteImport.update({
+  id: '/notificacoes',
+  path: '/notificacoes',
+  getParentRoute: () => EmpresaRoute,
+} as any)
+const EmpresaProdutosRoute = EmpresaProdutosRouteImport.update({
+  id: '/produtos',
+  path: '/produtos',
+  getParentRoute: () => EmpresaRoute,
+} as any)
+const EmpresaProfissionaisRoute = EmpresaProfissionaisRouteImport.update({
+  id: '/profissionais',
+  path: '/profissionais',
+  getParentRoute: () => EmpresaRoute,
+} as any)
+const EmpresaRelatoriosRoute = EmpresaRelatoriosRouteImport.update({
+  id: '/relatorios',
+  path: '/relatorios',
+  getParentRoute: () => EmpresaRoute,
+} as any)
+const EmpresaReservasProdutosRoute = EmpresaReservasProdutosRouteImport.update({
+  id: '/reservas-produtos',
+  path: '/reservas-produtos',
+  getParentRoute: () => EmpresaRoute,
+} as any)
+const EmpresaServicosRoute = EmpresaServicosRouteImport.update({
+  id: '/servicos',
+  path: '/servicos',
+  getParentRoute: () => EmpresaRoute,
+} as any)
+const PublicoIndexRoute = PublicoIndexRouteImport.update({
+  id: '/publico/',
+  path: '/publico/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PublicoSlugRoute = PublicoSlugRouteImport.update({
+  id: '/publico/$slug',
+  path: '/publico/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SuperadminIndexRoute = SuperadminIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => SuperadminRoute,
+} as any)
+const SuperadminAssinaturasRoute = SuperadminAssinaturasRouteImport.update({
+  id: '/assinaturas',
+  path: '/assinaturas',
+  getParentRoute: () => SuperadminRoute,
+} as any)
+const SuperadminConfiguracoesRoute = SuperadminConfiguracoesRouteImport.update({
+  id: '/configuracoes',
+  path: '/configuracoes',
+  getParentRoute: () => SuperadminRoute,
+} as any)
+const SuperadminControleAcessoRoute =
+  SuperadminControleAcessoRouteImport.update({
+    id: '/controle-acesso',
+    path: '/controle-acesso',
+    getParentRoute: () => SuperadminRoute,
+  } as any)
+const SuperadminCuponsRoute = SuperadminCuponsRouteImport.update({
+  id: '/cupons',
+  path: '/cupons',
+  getParentRoute: () => SuperadminRoute,
+} as any)
+const SuperadminCustosRoute = SuperadminCustosRouteImport.update({
+  id: '/custos',
+  path: '/custos',
+  getParentRoute: () => SuperadminRoute,
+} as any)
+const SuperadminEmpresasRoute = SuperadminEmpresasRouteImport.update({
+  id: '/empresas',
+  path: '/empresas',
+  getParentRoute: () => SuperadminRoute,
+} as any)
+const SuperadminPlanosRoute = SuperadminPlanosRouteImport.update({
+  id: '/planos',
+  path: '/planos',
+  getParentRoute: () => SuperadminRoute,
+} as any)
+const SuperadminReceitaRecorrenteRoute =
+  SuperadminReceitaRecorrenteRouteImport.update({
+    id: '/receita-recorrente',
+    path: '/receita-recorrente',
+    getParentRoute: () => SuperadminRoute,
+  } as any)
+const SuperadminUsuariosRoute = SuperadminUsuariosRouteImport.update({
+  id: '/usuarios',
+  path: '/usuarios',
+  getParentRoute: () => SuperadminRoute,
+} as any)
+const SuperadminVisaoGeralRoute = SuperadminVisaoGeralRouteImport.update({
+  id: '/visao-geral',
+  path: '/visao-geral',
+  getParentRoute: () => SuperadminRoute,
+} as any)
+const PublicoSlugIndexRoute = PublicoSlugIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => PublicoSlugRoute,
+} as any)
+const PublicoSlugAgendamentoRoute = PublicoSlugAgendamentoRouteImport.update({
+  id: '/agendamento',
+  path: '/agendamento',
+  getParentRoute: () => PublicoSlugRoute,
+} as any)
+const PublicoSlugCancelamentoRoute = PublicoSlugCancelamentoRouteImport.update({
+  id: '/cancelamento',
+  path: '/cancelamento',
+  getParentRoute: () => PublicoSlugRoute,
+} as any)
+const PublicoSlugConfirmacaoRoute = PublicoSlugConfirmacaoRouteImport.update({
+  id: '/confirmacao',
+  path: '/confirmacao',
+  getParentRoute: () => PublicoSlugRoute,
+} as any)
+const PublicoSlugConsultaRoute = PublicoSlugConsultaRouteImport.update({
+  id: '/consulta',
+  path: '/consulta',
+  getParentRoute: () => PublicoSlugRoute,
+} as any)
+const PublicoSlugReagendamentoRoute =
+  PublicoSlugReagendamentoRouteImport.update({
+    id: '/reagendamento',
+    path: '/reagendamento',
+    getParentRoute: () => PublicoSlugRoute,
+  } as any)
+const PublicoSlugReservaProdutosRoute =
+  PublicoSlugReservaProdutosRouteImport.update({
+    id: '/reserva-produtos',
+    path: '/reserva-produtos',
+    getParentRoute: () => PublicoSlugRoute,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/empresa': typeof EmpresaRouteWithChildren
+  '/superadmin': typeof SuperadminRouteWithChildren
+  '/empresa/agenda': typeof EmpresaAgendaRoute
+  '/empresa/agendamentos': typeof EmpresaAgendamentosRoute
+  '/empresa/assinatura': typeof EmpresaAssinaturaRoute
+  '/empresa/clientes': typeof EmpresaClientesRoute
+  '/empresa/combos': typeof EmpresaCombosRoute
+  '/empresa/comissoes': typeof EmpresaComissoesRoute
+  '/empresa/configuracoes': typeof EmpresaConfiguracoesRoute
+  '/empresa/dashboard': typeof EmpresaDashboardRoute
+  '/empresa/fidelidade': typeof EmpresaFidelidadeRoute
+  '/empresa/financeiro': typeof EmpresaFinanceiroRoute
+  '/empresa/lista-espera': typeof EmpresaListaEsperaRoute
+  '/empresa/notificacoes': typeof EmpresaNotificacoesRoute
+  '/empresa/produtos': typeof EmpresaProdutosRoute
+  '/empresa/profissionais': typeof EmpresaProfissionaisRoute
+  '/empresa/relatorios': typeof EmpresaRelatoriosRoute
+  '/empresa/reservas-produtos': typeof EmpresaReservasProdutosRoute
+  '/empresa/servicos': typeof EmpresaServicosRoute
+  '/publico/$slug': typeof PublicoSlugRouteWithChildren
+  '/superadmin/assinaturas': typeof SuperadminAssinaturasRoute
+  '/superadmin/configuracoes': typeof SuperadminConfiguracoesRoute
+  '/superadmin/controle-acesso': typeof SuperadminControleAcessoRoute
+  '/superadmin/cupons': typeof SuperadminCuponsRoute
+  '/superadmin/custos': typeof SuperadminCustosRoute
+  '/superadmin/empresas': typeof SuperadminEmpresasRoute
+  '/superadmin/planos': typeof SuperadminPlanosRoute
+  '/superadmin/receita-recorrente': typeof SuperadminReceitaRecorrenteRoute
+  '/superadmin/usuarios': typeof SuperadminUsuariosRoute
+  '/superadmin/visao-geral': typeof SuperadminVisaoGeralRoute
+  '/empresa/': typeof EmpresaIndexRoute
+  '/publico/': typeof PublicoIndexRoute
+  '/superadmin/': typeof SuperadminIndexRoute
+  '/publico/$slug/agendamento': typeof PublicoSlugAgendamentoRoute
+  '/publico/$slug/cancelamento': typeof PublicoSlugCancelamentoRoute
+  '/publico/$slug/confirmacao': typeof PublicoSlugConfirmacaoRoute
+  '/publico/$slug/consulta': typeof PublicoSlugConsultaRoute
+  '/publico/$slug/reagendamento': typeof PublicoSlugReagendamentoRoute
+  '/publico/$slug/reserva-produtos': typeof PublicoSlugReservaProdutosRoute
+  '/publico/$slug/': typeof PublicoSlugIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/empresa/agenda': typeof EmpresaAgendaRoute
+  '/empresa/agendamentos': typeof EmpresaAgendamentosRoute
+  '/empresa/assinatura': typeof EmpresaAssinaturaRoute
+  '/empresa/clientes': typeof EmpresaClientesRoute
+  '/empresa/combos': typeof EmpresaCombosRoute
+  '/empresa/comissoes': typeof EmpresaComissoesRoute
+  '/empresa/configuracoes': typeof EmpresaConfiguracoesRoute
+  '/empresa/dashboard': typeof EmpresaDashboardRoute
+  '/empresa/fidelidade': typeof EmpresaFidelidadeRoute
+  '/empresa/financeiro': typeof EmpresaFinanceiroRoute
+  '/empresa/lista-espera': typeof EmpresaListaEsperaRoute
+  '/empresa/notificacoes': typeof EmpresaNotificacoesRoute
+  '/empresa/produtos': typeof EmpresaProdutosRoute
+  '/empresa/profissionais': typeof EmpresaProfissionaisRoute
+  '/empresa/relatorios': typeof EmpresaRelatoriosRoute
+  '/empresa/reservas-produtos': typeof EmpresaReservasProdutosRoute
+  '/empresa/servicos': typeof EmpresaServicosRoute
+  '/superadmin/assinaturas': typeof SuperadminAssinaturasRoute
+  '/superadmin/configuracoes': typeof SuperadminConfiguracoesRoute
+  '/superadmin/controle-acesso': typeof SuperadminControleAcessoRoute
+  '/superadmin/cupons': typeof SuperadminCuponsRoute
+  '/superadmin/custos': typeof SuperadminCustosRoute
+  '/superadmin/empresas': typeof SuperadminEmpresasRoute
+  '/superadmin/planos': typeof SuperadminPlanosRoute
+  '/superadmin/receita-recorrente': typeof SuperadminReceitaRecorrenteRoute
+  '/superadmin/usuarios': typeof SuperadminUsuariosRoute
+  '/superadmin/visao-geral': typeof SuperadminVisaoGeralRoute
+  '/empresa': typeof EmpresaIndexRoute
+  '/publico': typeof PublicoIndexRoute
+  '/superadmin': typeof SuperadminIndexRoute
+  '/publico/$slug/agendamento': typeof PublicoSlugAgendamentoRoute
+  '/publico/$slug/cancelamento': typeof PublicoSlugCancelamentoRoute
+  '/publico/$slug/confirmacao': typeof PublicoSlugConfirmacaoRoute
+  '/publico/$slug/consulta': typeof PublicoSlugConsultaRoute
+  '/publico/$slug/reagendamento': typeof PublicoSlugReagendamentoRoute
+  '/publico/$slug/reserva-produtos': typeof PublicoSlugReservaProdutosRoute
+  '/publico/$slug': typeof PublicoSlugIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/empresa': typeof EmpresaRouteWithChildren
+  '/superadmin': typeof SuperadminRouteWithChildren
+  '/empresa/agenda': typeof EmpresaAgendaRoute
+  '/empresa/agendamentos': typeof EmpresaAgendamentosRoute
+  '/empresa/assinatura': typeof EmpresaAssinaturaRoute
+  '/empresa/clientes': typeof EmpresaClientesRoute
+  '/empresa/combos': typeof EmpresaCombosRoute
+  '/empresa/comissoes': typeof EmpresaComissoesRoute
+  '/empresa/configuracoes': typeof EmpresaConfiguracoesRoute
+  '/empresa/dashboard': typeof EmpresaDashboardRoute
+  '/empresa/fidelidade': typeof EmpresaFidelidadeRoute
+  '/empresa/financeiro': typeof EmpresaFinanceiroRoute
+  '/empresa/lista-espera': typeof EmpresaListaEsperaRoute
+  '/empresa/notificacoes': typeof EmpresaNotificacoesRoute
+  '/empresa/produtos': typeof EmpresaProdutosRoute
+  '/empresa/profissionais': typeof EmpresaProfissionaisRoute
+  '/empresa/relatorios': typeof EmpresaRelatoriosRoute
+  '/empresa/reservas-produtos': typeof EmpresaReservasProdutosRoute
+  '/empresa/servicos': typeof EmpresaServicosRoute
+  '/publico/$slug': typeof PublicoSlugRouteWithChildren
+  '/superadmin/assinaturas': typeof SuperadminAssinaturasRoute
+  '/superadmin/configuracoes': typeof SuperadminConfiguracoesRoute
+  '/superadmin/controle-acesso': typeof SuperadminControleAcessoRoute
+  '/superadmin/cupons': typeof SuperadminCuponsRoute
+  '/superadmin/custos': typeof SuperadminCustosRoute
+  '/superadmin/empresas': typeof SuperadminEmpresasRoute
+  '/superadmin/planos': typeof SuperadminPlanosRoute
+  '/superadmin/receita-recorrente': typeof SuperadminReceitaRecorrenteRoute
+  '/superadmin/usuarios': typeof SuperadminUsuariosRoute
+  '/superadmin/visao-geral': typeof SuperadminVisaoGeralRoute
+  '/empresa/': typeof EmpresaIndexRoute
+  '/publico/': typeof PublicoIndexRoute
+  '/superadmin/': typeof SuperadminIndexRoute
+  '/publico/$slug/agendamento': typeof PublicoSlugAgendamentoRoute
+  '/publico/$slug/cancelamento': typeof PublicoSlugCancelamentoRoute
+  '/publico/$slug/confirmacao': typeof PublicoSlugConfirmacaoRoute
+  '/publico/$slug/consulta': typeof PublicoSlugConsultaRoute
+  '/publico/$slug/reagendamento': typeof PublicoSlugReagendamentoRoute
+  '/publico/$slug/reserva-produtos': typeof PublicoSlugReservaProdutosRoute
+  '/publico/$slug/': typeof PublicoSlugIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/empresa'
+    | '/superadmin'
+    | '/empresa/agenda'
+    | '/empresa/agendamentos'
+    | '/empresa/assinatura'
+    | '/empresa/clientes'
+    | '/empresa/combos'
+    | '/empresa/comissoes'
+    | '/empresa/configuracoes'
+    | '/empresa/dashboard'
+    | '/empresa/fidelidade'
+    | '/empresa/financeiro'
+    | '/empresa/lista-espera'
+    | '/empresa/notificacoes'
+    | '/empresa/produtos'
+    | '/empresa/profissionais'
+    | '/empresa/relatorios'
+    | '/empresa/reservas-produtos'
+    | '/empresa/servicos'
+    | '/publico/$slug'
+    | '/superadmin/assinaturas'
+    | '/superadmin/configuracoes'
+    | '/superadmin/controle-acesso'
+    | '/superadmin/cupons'
+    | '/superadmin/custos'
+    | '/superadmin/empresas'
+    | '/superadmin/planos'
+    | '/superadmin/receita-recorrente'
+    | '/superadmin/usuarios'
+    | '/superadmin/visao-geral'
+    | '/empresa/'
+    | '/publico/'
+    | '/superadmin/'
+    | '/publico/$slug/agendamento'
+    | '/publico/$slug/cancelamento'
+    | '/publico/$slug/confirmacao'
+    | '/publico/$slug/consulta'
+    | '/publico/$slug/reagendamento'
+    | '/publico/$slug/reserva-produtos'
+    | '/publico/$slug/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/empresa/agenda'
+    | '/empresa/agendamentos'
+    | '/empresa/assinatura'
+    | '/empresa/clientes'
+    | '/empresa/combos'
+    | '/empresa/comissoes'
+    | '/empresa/configuracoes'
+    | '/empresa/dashboard'
+    | '/empresa/fidelidade'
+    | '/empresa/financeiro'
+    | '/empresa/lista-espera'
+    | '/empresa/notificacoes'
+    | '/empresa/produtos'
+    | '/empresa/profissionais'
+    | '/empresa/relatorios'
+    | '/empresa/reservas-produtos'
+    | '/empresa/servicos'
+    | '/superadmin/assinaturas'
+    | '/superadmin/configuracoes'
+    | '/superadmin/controle-acesso'
+    | '/superadmin/cupons'
+    | '/superadmin/custos'
+    | '/superadmin/empresas'
+    | '/superadmin/planos'
+    | '/superadmin/receita-recorrente'
+    | '/superadmin/usuarios'
+    | '/superadmin/visao-geral'
+    | '/empresa'
+    | '/publico'
+    | '/superadmin'
+    | '/publico/$slug/agendamento'
+    | '/publico/$slug/cancelamento'
+    | '/publico/$slug/confirmacao'
+    | '/publico/$slug/consulta'
+    | '/publico/$slug/reagendamento'
+    | '/publico/$slug/reserva-produtos'
+    | '/publico/$slug'
+  id:
+    | '__root__'
+    | '/'
+    | '/empresa'
+    | '/superadmin'
+    | '/empresa/agenda'
+    | '/empresa/agendamentos'
+    | '/empresa/assinatura'
+    | '/empresa/clientes'
+    | '/empresa/combos'
+    | '/empresa/comissoes'
+    | '/empresa/configuracoes'
+    | '/empresa/dashboard'
+    | '/empresa/fidelidade'
+    | '/empresa/financeiro'
+    | '/empresa/lista-espera'
+    | '/empresa/notificacoes'
+    | '/empresa/produtos'
+    | '/empresa/profissionais'
+    | '/empresa/relatorios'
+    | '/empresa/reservas-produtos'
+    | '/empresa/servicos'
+    | '/publico/$slug'
+    | '/superadmin/assinaturas'
+    | '/superadmin/configuracoes'
+    | '/superadmin/controle-acesso'
+    | '/superadmin/cupons'
+    | '/superadmin/custos'
+    | '/superadmin/empresas'
+    | '/superadmin/planos'
+    | '/superadmin/receita-recorrente'
+    | '/superadmin/usuarios'
+    | '/superadmin/visao-geral'
+    | '/empresa/'
+    | '/publico/'
+    | '/superadmin/'
+    | '/publico/$slug/agendamento'
+    | '/publico/$slug/cancelamento'
+    | '/publico/$slug/confirmacao'
+    | '/publico/$slug/consulta'
+    | '/publico/$slug/reagendamento'
+    | '/publico/$slug/reserva-produtos'
+    | '/publico/$slug/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  EmpresaRoute: typeof EmpresaRouteWithChildren
+  SuperadminRoute: typeof SuperadminRouteWithChildren
+  PublicoSlugRoute: typeof PublicoSlugRouteWithChildren
+  PublicoIndexRoute: typeof PublicoIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +534,396 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/empresa': {
+      id: '/empresa'
+      path: '/empresa'
+      fullPath: '/empresa'
+      preLoaderRoute: typeof EmpresaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/superadmin': {
+      id: '/superadmin'
+      path: '/superadmin'
+      fullPath: '/superadmin'
+      preLoaderRoute: typeof SuperadminRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/empresa/': {
+      id: '/empresa/'
+      path: '/'
+      fullPath: '/empresa/'
+      preLoaderRoute: typeof EmpresaIndexRouteImport
+      parentRoute: typeof EmpresaRoute
+    }
+    '/empresa/agenda': {
+      id: '/empresa/agenda'
+      path: '/agenda'
+      fullPath: '/empresa/agenda'
+      preLoaderRoute: typeof EmpresaAgendaRouteImport
+      parentRoute: typeof EmpresaRoute
+    }
+    '/empresa/agendamentos': {
+      id: '/empresa/agendamentos'
+      path: '/agendamentos'
+      fullPath: '/empresa/agendamentos'
+      preLoaderRoute: typeof EmpresaAgendamentosRouteImport
+      parentRoute: typeof EmpresaRoute
+    }
+    '/empresa/assinatura': {
+      id: '/empresa/assinatura'
+      path: '/assinatura'
+      fullPath: '/empresa/assinatura'
+      preLoaderRoute: typeof EmpresaAssinaturaRouteImport
+      parentRoute: typeof EmpresaRoute
+    }
+    '/empresa/clientes': {
+      id: '/empresa/clientes'
+      path: '/clientes'
+      fullPath: '/empresa/clientes'
+      preLoaderRoute: typeof EmpresaClientesRouteImport
+      parentRoute: typeof EmpresaRoute
+    }
+    '/empresa/combos': {
+      id: '/empresa/combos'
+      path: '/combos'
+      fullPath: '/empresa/combos'
+      preLoaderRoute: typeof EmpresaCombosRouteImport
+      parentRoute: typeof EmpresaRoute
+    }
+    '/empresa/comissoes': {
+      id: '/empresa/comissoes'
+      path: '/comissoes'
+      fullPath: '/empresa/comissoes'
+      preLoaderRoute: typeof EmpresaComissoesRouteImport
+      parentRoute: typeof EmpresaRoute
+    }
+    '/empresa/configuracoes': {
+      id: '/empresa/configuracoes'
+      path: '/configuracoes'
+      fullPath: '/empresa/configuracoes'
+      preLoaderRoute: typeof EmpresaConfiguracoesRouteImport
+      parentRoute: typeof EmpresaRoute
+    }
+    '/empresa/dashboard': {
+      id: '/empresa/dashboard'
+      path: '/dashboard'
+      fullPath: '/empresa/dashboard'
+      preLoaderRoute: typeof EmpresaDashboardRouteImport
+      parentRoute: typeof EmpresaRoute
+    }
+    '/empresa/fidelidade': {
+      id: '/empresa/fidelidade'
+      path: '/fidelidade'
+      fullPath: '/empresa/fidelidade'
+      preLoaderRoute: typeof EmpresaFidelidadeRouteImport
+      parentRoute: typeof EmpresaRoute
+    }
+    '/empresa/financeiro': {
+      id: '/empresa/financeiro'
+      path: '/financeiro'
+      fullPath: '/empresa/financeiro'
+      preLoaderRoute: typeof EmpresaFinanceiroRouteImport
+      parentRoute: typeof EmpresaRoute
+    }
+    '/empresa/lista-espera': {
+      id: '/empresa/lista-espera'
+      path: '/lista-espera'
+      fullPath: '/empresa/lista-espera'
+      preLoaderRoute: typeof EmpresaListaEsperaRouteImport
+      parentRoute: typeof EmpresaRoute
+    }
+    '/empresa/notificacoes': {
+      id: '/empresa/notificacoes'
+      path: '/notificacoes'
+      fullPath: '/empresa/notificacoes'
+      preLoaderRoute: typeof EmpresaNotificacoesRouteImport
+      parentRoute: typeof EmpresaRoute
+    }
+    '/empresa/produtos': {
+      id: '/empresa/produtos'
+      path: '/produtos'
+      fullPath: '/empresa/produtos'
+      preLoaderRoute: typeof EmpresaProdutosRouteImport
+      parentRoute: typeof EmpresaRoute
+    }
+    '/empresa/profissionais': {
+      id: '/empresa/profissionais'
+      path: '/profissionais'
+      fullPath: '/empresa/profissionais'
+      preLoaderRoute: typeof EmpresaProfissionaisRouteImport
+      parentRoute: typeof EmpresaRoute
+    }
+    '/empresa/relatorios': {
+      id: '/empresa/relatorios'
+      path: '/relatorios'
+      fullPath: '/empresa/relatorios'
+      preLoaderRoute: typeof EmpresaRelatoriosRouteImport
+      parentRoute: typeof EmpresaRoute
+    }
+    '/empresa/reservas-produtos': {
+      id: '/empresa/reservas-produtos'
+      path: '/reservas-produtos'
+      fullPath: '/empresa/reservas-produtos'
+      preLoaderRoute: typeof EmpresaReservasProdutosRouteImport
+      parentRoute: typeof EmpresaRoute
+    }
+    '/empresa/servicos': {
+      id: '/empresa/servicos'
+      path: '/servicos'
+      fullPath: '/empresa/servicos'
+      preLoaderRoute: typeof EmpresaServicosRouteImport
+      parentRoute: typeof EmpresaRoute
+    }
+    '/publico/': {
+      id: '/publico/'
+      path: '/publico'
+      fullPath: '/publico/'
+      preLoaderRoute: typeof PublicoIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/publico/$slug': {
+      id: '/publico/$slug'
+      path: '/publico/$slug'
+      fullPath: '/publico/$slug'
+      preLoaderRoute: typeof PublicoSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/superadmin/': {
+      id: '/superadmin/'
+      path: '/'
+      fullPath: '/superadmin/'
+      preLoaderRoute: typeof SuperadminIndexRouteImport
+      parentRoute: typeof SuperadminRoute
+    }
+    '/superadmin/assinaturas': {
+      id: '/superadmin/assinaturas'
+      path: '/assinaturas'
+      fullPath: '/superadmin/assinaturas'
+      preLoaderRoute: typeof SuperadminAssinaturasRouteImport
+      parentRoute: typeof SuperadminRoute
+    }
+    '/superadmin/configuracoes': {
+      id: '/superadmin/configuracoes'
+      path: '/configuracoes'
+      fullPath: '/superadmin/configuracoes'
+      preLoaderRoute: typeof SuperadminConfiguracoesRouteImport
+      parentRoute: typeof SuperadminRoute
+    }
+    '/superadmin/controle-acesso': {
+      id: '/superadmin/controle-acesso'
+      path: '/controle-acesso'
+      fullPath: '/superadmin/controle-acesso'
+      preLoaderRoute: typeof SuperadminControleAcessoRouteImport
+      parentRoute: typeof SuperadminRoute
+    }
+    '/superadmin/cupons': {
+      id: '/superadmin/cupons'
+      path: '/cupons'
+      fullPath: '/superadmin/cupons'
+      preLoaderRoute: typeof SuperadminCuponsRouteImport
+      parentRoute: typeof SuperadminRoute
+    }
+    '/superadmin/custos': {
+      id: '/superadmin/custos'
+      path: '/custos'
+      fullPath: '/superadmin/custos'
+      preLoaderRoute: typeof SuperadminCustosRouteImport
+      parentRoute: typeof SuperadminRoute
+    }
+    '/superadmin/empresas': {
+      id: '/superadmin/empresas'
+      path: '/empresas'
+      fullPath: '/superadmin/empresas'
+      preLoaderRoute: typeof SuperadminEmpresasRouteImport
+      parentRoute: typeof SuperadminRoute
+    }
+    '/superadmin/planos': {
+      id: '/superadmin/planos'
+      path: '/planos'
+      fullPath: '/superadmin/planos'
+      preLoaderRoute: typeof SuperadminPlanosRouteImport
+      parentRoute: typeof SuperadminRoute
+    }
+    '/superadmin/receita-recorrente': {
+      id: '/superadmin/receita-recorrente'
+      path: '/receita-recorrente'
+      fullPath: '/superadmin/receita-recorrente'
+      preLoaderRoute: typeof SuperadminReceitaRecorrenteRouteImport
+      parentRoute: typeof SuperadminRoute
+    }
+    '/superadmin/usuarios': {
+      id: '/superadmin/usuarios'
+      path: '/usuarios'
+      fullPath: '/superadmin/usuarios'
+      preLoaderRoute: typeof SuperadminUsuariosRouteImport
+      parentRoute: typeof SuperadminRoute
+    }
+    '/superadmin/visao-geral': {
+      id: '/superadmin/visao-geral'
+      path: '/visao-geral'
+      fullPath: '/superadmin/visao-geral'
+      preLoaderRoute: typeof SuperadminVisaoGeralRouteImport
+      parentRoute: typeof SuperadminRoute
+    }
+    '/publico/$slug/': {
+      id: '/publico/$slug/'
+      path: '/'
+      fullPath: '/publico/$slug/'
+      preLoaderRoute: typeof PublicoSlugIndexRouteImport
+      parentRoute: typeof PublicoSlugRoute
+    }
+    '/publico/$slug/agendamento': {
+      id: '/publico/$slug/agendamento'
+      path: '/agendamento'
+      fullPath: '/publico/$slug/agendamento'
+      preLoaderRoute: typeof PublicoSlugAgendamentoRouteImport
+      parentRoute: typeof PublicoSlugRoute
+    }
+    '/publico/$slug/cancelamento': {
+      id: '/publico/$slug/cancelamento'
+      path: '/cancelamento'
+      fullPath: '/publico/$slug/cancelamento'
+      preLoaderRoute: typeof PublicoSlugCancelamentoRouteImport
+      parentRoute: typeof PublicoSlugRoute
+    }
+    '/publico/$slug/confirmacao': {
+      id: '/publico/$slug/confirmacao'
+      path: '/confirmacao'
+      fullPath: '/publico/$slug/confirmacao'
+      preLoaderRoute: typeof PublicoSlugConfirmacaoRouteImport
+      parentRoute: typeof PublicoSlugRoute
+    }
+    '/publico/$slug/consulta': {
+      id: '/publico/$slug/consulta'
+      path: '/consulta'
+      fullPath: '/publico/$slug/consulta'
+      preLoaderRoute: typeof PublicoSlugConsultaRouteImport
+      parentRoute: typeof PublicoSlugRoute
+    }
+    '/publico/$slug/reagendamento': {
+      id: '/publico/$slug/reagendamento'
+      path: '/reagendamento'
+      fullPath: '/publico/$slug/reagendamento'
+      preLoaderRoute: typeof PublicoSlugReagendamentoRouteImport
+      parentRoute: typeof PublicoSlugRoute
+    }
+    '/publico/$slug/reserva-produtos': {
+      id: '/publico/$slug/reserva-produtos'
+      path: '/reserva-produtos'
+      fullPath: '/publico/$slug/reserva-produtos'
+      preLoaderRoute: typeof PublicoSlugReservaProdutosRouteImport
+      parentRoute: typeof PublicoSlugRoute
+    }
   }
 }
 
+interface EmpresaRouteChildren {
+  EmpresaAgendaRoute: typeof EmpresaAgendaRoute
+  EmpresaAgendamentosRoute: typeof EmpresaAgendamentosRoute
+  EmpresaAssinaturaRoute: typeof EmpresaAssinaturaRoute
+  EmpresaClientesRoute: typeof EmpresaClientesRoute
+  EmpresaCombosRoute: typeof EmpresaCombosRoute
+  EmpresaComissoesRoute: typeof EmpresaComissoesRoute
+  EmpresaConfiguracoesRoute: typeof EmpresaConfiguracoesRoute
+  EmpresaDashboardRoute: typeof EmpresaDashboardRoute
+  EmpresaFidelidadeRoute: typeof EmpresaFidelidadeRoute
+  EmpresaFinanceiroRoute: typeof EmpresaFinanceiroRoute
+  EmpresaListaEsperaRoute: typeof EmpresaListaEsperaRoute
+  EmpresaNotificacoesRoute: typeof EmpresaNotificacoesRoute
+  EmpresaProdutosRoute: typeof EmpresaProdutosRoute
+  EmpresaProfissionaisRoute: typeof EmpresaProfissionaisRoute
+  EmpresaRelatoriosRoute: typeof EmpresaRelatoriosRoute
+  EmpresaReservasProdutosRoute: typeof EmpresaReservasProdutosRoute
+  EmpresaServicosRoute: typeof EmpresaServicosRoute
+  EmpresaIndexRoute: typeof EmpresaIndexRoute
+}
+
+const EmpresaRouteChildren: EmpresaRouteChildren = {
+  EmpresaAgendaRoute: EmpresaAgendaRoute,
+  EmpresaAgendamentosRoute: EmpresaAgendamentosRoute,
+  EmpresaAssinaturaRoute: EmpresaAssinaturaRoute,
+  EmpresaClientesRoute: EmpresaClientesRoute,
+  EmpresaCombosRoute: EmpresaCombosRoute,
+  EmpresaComissoesRoute: EmpresaComissoesRoute,
+  EmpresaConfiguracoesRoute: EmpresaConfiguracoesRoute,
+  EmpresaDashboardRoute: EmpresaDashboardRoute,
+  EmpresaFidelidadeRoute: EmpresaFidelidadeRoute,
+  EmpresaFinanceiroRoute: EmpresaFinanceiroRoute,
+  EmpresaListaEsperaRoute: EmpresaListaEsperaRoute,
+  EmpresaNotificacoesRoute: EmpresaNotificacoesRoute,
+  EmpresaProdutosRoute: EmpresaProdutosRoute,
+  EmpresaProfissionaisRoute: EmpresaProfissionaisRoute,
+  EmpresaRelatoriosRoute: EmpresaRelatoriosRoute,
+  EmpresaReservasProdutosRoute: EmpresaReservasProdutosRoute,
+  EmpresaServicosRoute: EmpresaServicosRoute,
+  EmpresaIndexRoute: EmpresaIndexRoute,
+}
+
+const EmpresaRouteWithChildren =
+  EmpresaRoute._addFileChildren(EmpresaRouteChildren)
+
+interface SuperadminRouteChildren {
+  SuperadminAssinaturasRoute: typeof SuperadminAssinaturasRoute
+  SuperadminConfiguracoesRoute: typeof SuperadminConfiguracoesRoute
+  SuperadminControleAcessoRoute: typeof SuperadminControleAcessoRoute
+  SuperadminCuponsRoute: typeof SuperadminCuponsRoute
+  SuperadminCustosRoute: typeof SuperadminCustosRoute
+  SuperadminEmpresasRoute: typeof SuperadminEmpresasRoute
+  SuperadminPlanosRoute: typeof SuperadminPlanosRoute
+  SuperadminReceitaRecorrenteRoute: typeof SuperadminReceitaRecorrenteRoute
+  SuperadminUsuariosRoute: typeof SuperadminUsuariosRoute
+  SuperadminVisaoGeralRoute: typeof SuperadminVisaoGeralRoute
+  SuperadminIndexRoute: typeof SuperadminIndexRoute
+}
+
+const SuperadminRouteChildren: SuperadminRouteChildren = {
+  SuperadminAssinaturasRoute: SuperadminAssinaturasRoute,
+  SuperadminConfiguracoesRoute: SuperadminConfiguracoesRoute,
+  SuperadminControleAcessoRoute: SuperadminControleAcessoRoute,
+  SuperadminCuponsRoute: SuperadminCuponsRoute,
+  SuperadminCustosRoute: SuperadminCustosRoute,
+  SuperadminEmpresasRoute: SuperadminEmpresasRoute,
+  SuperadminPlanosRoute: SuperadminPlanosRoute,
+  SuperadminReceitaRecorrenteRoute: SuperadminReceitaRecorrenteRoute,
+  SuperadminUsuariosRoute: SuperadminUsuariosRoute,
+  SuperadminVisaoGeralRoute: SuperadminVisaoGeralRoute,
+  SuperadminIndexRoute: SuperadminIndexRoute,
+}
+
+const SuperadminRouteWithChildren = SuperadminRoute._addFileChildren(
+  SuperadminRouteChildren,
+)
+
+interface PublicoSlugRouteChildren {
+  PublicoSlugAgendamentoRoute: typeof PublicoSlugAgendamentoRoute
+  PublicoSlugCancelamentoRoute: typeof PublicoSlugCancelamentoRoute
+  PublicoSlugConfirmacaoRoute: typeof PublicoSlugConfirmacaoRoute
+  PublicoSlugConsultaRoute: typeof PublicoSlugConsultaRoute
+  PublicoSlugReagendamentoRoute: typeof PublicoSlugReagendamentoRoute
+  PublicoSlugReservaProdutosRoute: typeof PublicoSlugReservaProdutosRoute
+  PublicoSlugIndexRoute: typeof PublicoSlugIndexRoute
+}
+
+const PublicoSlugRouteChildren: PublicoSlugRouteChildren = {
+  PublicoSlugAgendamentoRoute: PublicoSlugAgendamentoRoute,
+  PublicoSlugCancelamentoRoute: PublicoSlugCancelamentoRoute,
+  PublicoSlugConfirmacaoRoute: PublicoSlugConfirmacaoRoute,
+  PublicoSlugConsultaRoute: PublicoSlugConsultaRoute,
+  PublicoSlugReagendamentoRoute: PublicoSlugReagendamentoRoute,
+  PublicoSlugReservaProdutosRoute: PublicoSlugReservaProdutosRoute,
+  PublicoSlugIndexRoute: PublicoSlugIndexRoute,
+}
+
+const PublicoSlugRouteWithChildren = PublicoSlugRoute._addFileChildren(
+  PublicoSlugRouteChildren,
+)
+
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  EmpresaRoute: EmpresaRouteWithChildren,
+  SuperadminRoute: SuperadminRouteWithChildren,
+  PublicoSlugRoute: PublicoSlugRouteWithChildren,
+  PublicoIndexRoute: PublicoIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
